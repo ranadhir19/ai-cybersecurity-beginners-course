@@ -1,0 +1,7 @@
+Day,Desk,Event,Phase
+Mon,Attacker,"A polished lure drafted in seconds from public posts","Recon moving into exploitation"
+Tue,Attacker,"A familiar voice recorded saying words it never said","Exploitation (preparation)"
+Wed,Attacker,"Stolen passwords from an old breach tried against many services","Scanning moving into access"
+Thu,Attacker,"A hundred polite, personal conversations run at once","Exploitation at scale"
+Fri,Defender,"Software groups the week's alerts; two are flagged for a human","Report and fix"
+Fri,Defender,"The 3 a.m. login from an unfamiliar place is confirmed false and closed","Report and fix"

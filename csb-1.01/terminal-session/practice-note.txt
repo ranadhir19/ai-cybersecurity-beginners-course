@@ -1,0 +1,4 @@
+This is a practice file. It belongs to the course sandbox.
+Its owner is you, the learner. It records nothing real.
+The one rule of this sandbox: work only on your own files,
+on provided data, or on systems you hold written permission to test.
