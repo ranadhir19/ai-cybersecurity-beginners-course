@@ -1,0 +1,13 @@
+rule_id,area,setting,value
+R01,length,minimum_length,14
+R02,length,maximum_length,12
+R03,composition,required_symbols,uppercase+digit+symbol
+R04,rotation,forced_change_days,30
+R05,generation,manager_provided,yes
+R06,reuse,same_password_across_systems,allowed
+R07,mfa,second_factor,sms_code_only
+R08,mfa,passkey_available,no
+R09,recovery,recovery_code_storage,shared_spreadsheet
+R10,recovery,recovery_code_storage_2,sealed_envelope_home
+R11,lockout,failed_attempts_before_lock,10
+R12,passphrase,manager_generated_length,20
