@@ -2,6 +2,6 @@ Step,Who acts,What happens in plain language
 Create,Your device,Two linked keys are invented; the private key is stored on the device and never leaves it
 Create,The service,Receives and stores only the public key
 Sign in,The service,Sends a fresh challenge made for this one attempt
-Sign in,Your device,Checks you are present and that the asking service's identity matches the key's service
+Sign in,Your device,Checks you are present, and that the asking service's identity matches the key's service
 Sign in,Your device,Answers the challenge with the private key — the key itself is never sent
 Sign in,The service,Checks the answer against the public key; a correct answer could only come from its partner
