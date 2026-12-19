@@ -1,0 +1,6 @@
+step,box,if_this_then
+1,STOP — do not act inside the message,Always first; whatever the message says
+2,Choose your own channel (known contact; known record; the app you open yourself),Never the message's link; number; or reply path
+3,Ask: did the real person confirm this through that channel?,Yes → step 4; No or cannot confirm → step 5
+4,Act minutes later on the confirmed instruction,The honest message survives the check
+5,Do not act; report the message,Acted already → report fast; per Part 1
