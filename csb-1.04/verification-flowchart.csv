@@ -1,0 +1,8 @@
+step,box,if_this_then
+1,STOP — do not act inside the conversation,"Always first, whatever the voice, face, or urgency says"
+2,"Ask for the family code word (agreed in person, never written in a message)","Given correctly → step 3; refused, wrong, or silence → step 6"
+3,Callback on the number you already hold for that person,Never a number the message or call supplied
+4,"Ask: did the real person confirm this, through that callback, with the code word given?","Yes, and no money asked → step 7; Yes, and money asked → step 5; No or cannot confirm → step 6"
+5,"MONEY BRANCH, DOUBLED — money waits for BOTH the code word AND the callback confirmation together",Either check missing or failed → step 6; both pass → step 7
+6,Do not act; do not pay; tell the household what arrived,"Acted already → report fast, per Part 1"
+7,"Act, minutes later, on the confirmed request",The honest request survives the check
