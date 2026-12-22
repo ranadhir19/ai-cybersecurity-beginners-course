@@ -1,0 +1,11 @@
+name,link_lies,urgent_words,sender_authorised,label
+Payroll warning,True,3,False,spam
+Parcel redelivery,True,2,False,spam
+Supplier invoice,False,0,True,wanted
+Password reset,True,4,False,spam
+Meeting notes,False,0,True,wanted
+Charity appeal,False,1,False,spam
+Statement notice,False,0,True,wanted
+Supplier reminder,False,1,False,wanted
+Prize notice,True,3,False,spam
+Team newsletter,False,0,True,wanted

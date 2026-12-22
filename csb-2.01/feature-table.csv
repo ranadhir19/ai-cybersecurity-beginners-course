@@ -1,0 +1,7 @@
+number,feature,value_for_specimen,cost_to_make_innocent
+1,Link destination differs from displayed text,Yes,Dearer — the destination must be a place the sender controls
+2,Sender authorised for the claimed address,No,Dearest — entitlement is granted by the address's owner
+3,Reply address differs from sender address,Yes,Cheap-to-dearer — hiding it breaks the sender's own reply path
+4,Urgency words (count),3,Free — polish costs nothing
+5,Attachment present,No,(Neutral row — accuses nothing either way)
+6,Arrival hour matches sender's office hours,No (03:12),Cheap — a sender can schedule
