@@ -1,0 +1,7 @@
+family,does,spreads_by,wants
+Virus,Attaches itself to a clean file,Travels when the file is shared,"A carrier, opened"
+Worm,Copies itself,"Machine to machine, no click",The network itself
+Trojan,Dresses as something wanted,A person installs it,To be welcomed in
+Spyware / keylogger,Watches and records,"Quietly, inside other arrivals",What you type
+RAT (remote access trojan),Hands the machine over,Like the trojan it is named for,Control itself
+Ransomware,"Copies, then locks",Through the ordinary lure,"Your files, held hostage"
