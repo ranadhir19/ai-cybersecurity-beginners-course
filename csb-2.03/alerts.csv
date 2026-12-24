@@ -1,0 +1,9 @@
+id,source,severity,confidence
+A1,identity sensor,5,high
+A2,endpoint sensor,4,high
+A3,email gateway,2,low
+A4,network sensor,3,medium
+A5,identity sensor,4,low
+A6,server sensor,5,medium
+A7,email gateway,1,low
+A8,endpoint sensor,3,high

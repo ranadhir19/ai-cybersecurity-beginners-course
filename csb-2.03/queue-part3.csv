@@ -1,0 +1,13 @@
+id,source,severity,confidence
+Q01,identity sensor,5,high
+Q02,server sensor,5,medium
+Q03,email gateway,4,high
+Q04,endpoint sensor,4,low
+Q05,network sensor,3,high
+Q06,identity sensor,4,medium
+Q07,email gateway,2,low
+Q08,endpoint sensor,3,medium
+Q09,server sensor,5,high
+Q10,network sensor,2,medium
+Q11,identity sensor,3,low
+Q12,email gateway,1,low
