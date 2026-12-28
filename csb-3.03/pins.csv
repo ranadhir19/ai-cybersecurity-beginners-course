@@ -1,0 +1,6 @@
+pin,control,step,boundary,threat_id
+1,allowlist,2,the public edge,T3
+2,rate limit,3,the counting desk inside the server,T2
+3,server-side key in environment variables,4,the model boundary,T1
+4,safe logging,5,where the record is written,T4
+5,spend alert,6,the watch beneath the road,T5

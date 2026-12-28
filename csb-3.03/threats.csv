@@ -1,0 +1,6 @@
+threat_id,rank,threat,one_line_cost,control
+T1,1,leaked key,One copy ends your control of the account,server-side key in environment variables
+T2,2,cost runaway,Helpful answers become a meter spinning in an empty room,rate limit
+T3,3,open endpoint,Strangers use your paid service as their free one,allowlist
+T4,4,secrets in the logs,"Debugging records quietly store keys, or private material users pasted",safe logging
+T5,5,late discovery,The first four are found by the bill,spend alert
