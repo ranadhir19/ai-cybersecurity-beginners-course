@@ -1,9 +1,9 @@
-finding_id,what_was_found,severity,control
-F1,API key sitting in visitor (client) code,critical,server-side key in environment variables
-F2,API key committed to a public repository,critical,revoke and rotate; key in environment variables
-F3,No rate limit on calls per caller,high,rate limit
-F4,No spend alert set,high,spend alert
-F5,Endpoint open to any caller (no allowlist),high,allowlist
-F6,Startup log prints the key,medium,safe logging: redact secrets
-F7,Full user prompts stored in logs by default,medium,safe logging: log metadata only
-F8,No plan to rotate the key after a leak,low,rotation plan
+finding,what,severity,control
+F1,API key sitting in visitor (client) code,critical,Server-side key in environment variables
+F2,API key committed to a public repository,critical,Revoke and rotate; key in environment variables
+F3,No rate limit on calls per caller,high,Rate limit
+F4,No spend alert set,high,Spend alert
+F5,Endpoint open to any caller (no allowlist),high,Allowlist
+F6,Startup log prints the key,medium,Safe logging: redact secrets
+F7,Full user prompts stored in logs by default,medium,Safe logging: log metadata only
+F8,No plan to rotate the key after a leak,low,Rotation plan

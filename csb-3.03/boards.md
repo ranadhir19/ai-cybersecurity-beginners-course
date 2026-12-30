@@ -1,8 +1,8 @@
-# CSB 3.03 — Boards (Part 2)
+# CSB 3.03 Part 2 — Boards B1–B2 as provided tables
 
-## Board B1 — the ranked threat picture (Part 2 §3a)
+### 3a. Board B1 as a provided table (the ranked threat picture; repo-bound)
 
-The five threats exactly as Part 1 (S4) named and ranked them, with the control Part 1 (S5) placed on each:
+The five threats exactly as Part 1 (S4) named and ranked them, with the control Part 1 (S5) placed on each (repo: csb-3.03/threats table once Module 3 repo content lands):
 
 | Rank | Threat (T) | One-line cost (from Part 1) | Control that answers it |
 |---|---|---|---|
@@ -12,7 +12,7 @@ The five threats exactly as Part 1 (S4) named and ranked them, with the control 
 | 4 | T4 — secrets in the logs | Debugging records quietly store keys, or private material users pasted | Safe logging |
 | 5 | T5 — late discovery | The first four are found by the bill | Spend alert |
 
-## Board B2 — the request path (Part 2 §3b)
+### 3b. Board B2 as a provided table (the request path; repo-bound)
 
 | Step | What happens | Boundary crossed |
 |---|---|---|
@@ -23,7 +23,7 @@ The five threats exactly as Part 1 (S4) named and ranked them, with the control 
 | 5 | The answer returns; the record is written; the answer is sent on | Where the record is written |
 | 6 | Beneath the road, usage is watched against a line chosen in advance | The watch beneath the road |
 
-## The five control pins (Part 2 §3c)
+### 3c. The control pins as a provided table (repo-bound)
 
 | Pin | Control | Placed on (B2 step and boundary) | Threat it answers |
 |---|---|---|---|
@@ -32,5 +32,3 @@ The five threats exactly as Part 1 (S4) named and ranked them, with the control 
 | 3 | Server-side key in environment variables | Step 4 — the model boundary | T1 — leaked key |
 | 4 | Safe logging | Step 5 — where the record is written | T4 — secrets in the logs |
 | 5 | Spend alert | Step 6 — the watch beneath the road | T5 — late discovery |
-
-Teaching line carried on screen: the pin order on the road (allowlist, rate limit, key, safe logging, spend alert) is **not** the ranking order on B1 — a control stands where the request meets it, not where its threat ranks.
