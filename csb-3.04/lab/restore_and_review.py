@@ -1,7 +1,16 @@
-"""CSB 3.04 Part 3 — Combined backup restore test and guided account-review lab."""
+"""CSB 3.04 Part 3 lab — a real restore test on provided practice data
+plus a guided account-review pass over a provided fictional account table.
+All files, accounts and records are fictional provided data; no network,
+no real backup, no real account is touched.
+Run: python3 restore_and_review.py — prints the restore log and the
+review checklist flags."""
 import hashlib
 
-# --- Listing 1: Restore test ---
+# LISTING 1: the restore test. MANIFEST records, for each practice file,
+# the size and SHA-256 checksum taken when the backup was made. BACKUP
+# holds the bytes actually stored in the practice backup. Restoring
+# means copying BACKUP into a fresh folder (here, a fresh dict standing
+# in for that folder) and checking every restored file against MANIFEST.
 MANIFEST = {
     "playbook.txt": (58, "9174f3630ffa73cf4b6df5bc67baa6d90cb14b75315196a108d3874d4015bcc3"),
     "accounts-note.txt": (63, "53ea0bda60ee3aa3f9b3b1be4e544ed797f8074646a4e16f3742cfd1d0365f46"),
@@ -19,7 +28,7 @@ BACKUP = {
     "travel-plan.txt": "Spring trip: train on Friday, market on Saturday, home Sunday.\n",
 }
 
-restored = {}
+restored = {}  # the fresh folder, as a dict of name -> restored content
 for name in MANIFEST:
     restored[name] = BACKUP[name]
 
@@ -40,7 +49,12 @@ print("RESTORE: bytes verified OK:", ok_bytes, "of", total_bytes)
 print("RESTORE: verdict:", "RESTORE INCOMPLETE - re-make the backup and test again"
       if failed else "RESTORE VERIFIED")
 
-# --- Listing 2: Guided account-review pass ---
+# LISTING 2: the guided account-review pass. Each provided fictional
+# account is tabled with three facts: whether its password is unique,
+# whether a passkey is enrolled, and where its recovery codes are kept.
+# An account needs action if any one of the three fails the playbook's
+# accounts section (CSB 1.02 Part 4): unique password in a manager,
+# passkey where offered, recovery codes stored somewhere survivable.
 SAFE_RECOVERY = {"sealed envelope", "manager vault"}
 ACCOUNTS = [
     ("email", "unique", "yes", "sealed envelope"),
